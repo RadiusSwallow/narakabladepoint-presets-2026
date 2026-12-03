@@ -1,0 +1,7 @@
+# mydu-51231a
+*.log
+target/
+.DS_Store
+*.pyc
+.venv/
+# page-mydu-51231a
