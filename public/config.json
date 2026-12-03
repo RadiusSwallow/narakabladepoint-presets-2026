@@ -1,0 +1,11 @@
+{
+  "autoload": {
+    "psr-4": {
+      "NarakabladepointPresets2026": "src/"
+    }
+  },
+  "require": {
+    "php": ">=8.0"
+  },
+  "mark": "page-mydu-51231a"
+}
